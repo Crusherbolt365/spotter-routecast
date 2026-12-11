@@ -2,6 +2,8 @@
 
 Weather-aware truck route comparison built with React, TypeScript, MapLibre GL and Django REST Framework.
 
+[Hosted application](https://spotter-routecast.vercel.app)
+
 Enter an origin, destination, departure time and load weight. The app finds distinct road routes, checks weather at each checkpoint's arrival time, and ranks the options. A separate 0-48 hour slider shows forecast conditions across the trip corridor.
 
 ## Run locally
