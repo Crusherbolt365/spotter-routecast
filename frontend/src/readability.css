@@ -1,0 +1,188 @@
+/* Dense map labels are metadata; form controls and decisions remain readable. */
+label > span,
+.field > span,
+.spacing legend {
+  font-size: 0.875rem;
+}
+.location-pair input,
+.field > input,
+.unit-input input {
+  font-size: 1rem;
+}
+.segments button,
+.primary,
+.demo-button {
+  font-size: 0.875rem;
+}
+.route-name {
+  font-size: 0.9375rem;
+}
+.recommended-badge,
+.blocked-badge,
+.alternate-badge {
+  font-size: 0.6875rem;
+}
+.card-metrics > span,
+.subtle,
+.risk-numbers > span,
+.card-bottom {
+  font-size: 0.75rem;
+}
+.risk-numbers {
+  gap: 6px;
+}
+.risk-numbers b {
+  font-size: 0.8125rem;
+}
+.panel-foot p,
+.loading-note {
+  font-size: 0.75rem;
+}
+.recommendation strong {
+  font-size: 0.9375rem;
+}
+.recommendation p {
+  font-size: 0.8125rem;
+}
+.data-tag {
+  font-size: 0.625rem;
+}
+.trip-chip,
+.heat-toggle {
+  font-size: 0.8125rem;
+}
+.forecast-heading h2 {
+  font-size: 1rem;
+}
+.eyebrow {
+  font-size: 0.6875rem;
+}
+.planning-badge,
+.ticks button,
+.legend span,
+.forecast-note,
+.truck-key {
+  font-size: 0.75rem;
+}
+.legend {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.forecast-note {
+  line-height: 1.5;
+}
+.forecast-dock {
+  padding: 19px 22px 14px;
+}
+.selected-summary {
+  bottom: 241px;
+}
+.truck-key {
+  bottom: 334px;
+}
+.checkpoint-drawer {
+  bottom: 334px;
+}
+.arrival > span,
+.arrival strong,
+.detail-button {
+  font-size: 0.8125rem;
+}
+.statusbar {
+  font-size: 0.6875rem;
+  height: auto;
+  min-height: 32px;
+  line-height: 1.5;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+.statusbar > span {
+  max-width: 55%;
+}
+th,
+td {
+  font-size: 0.8125rem;
+}
+.panel-heading p {
+  font-size: 0.875rem;
+}
+@media (max-width: 1100px) {
+  .legend {
+    gap: 10px;
+  }
+  .forecast-note {
+    font-size: 0.6875rem;
+  }
+  .selected-summary {
+    bottom: 264px;
+  }
+  .truck-key {
+    bottom: 357px;
+  }
+  .checkpoint-drawer {
+    bottom: 357px;
+  }
+  .arrival strong {
+    font-size: 0.75rem;
+  }
+  .detail-button {
+    font-size: 0.75rem;
+  }
+  .risk-numbers > span {
+    font-size: 0.6875rem;
+  }
+}
+@media (max-width: 700px) {
+  .location-pair input {
+    font-size: 0.875rem;
+  }
+  .field > input {
+    font-size: 0.8125rem;
+  }
+  .selected-summary {
+    bottom: 268px;
+  }
+  .forecast-dock {
+    padding: 16px 14px;
+  }
+  .truck-key {
+    bottom: 378px;
+  }
+  .checkpoint-drawer {
+    bottom: 378px;
+  }
+  .forecast-heading h2 {
+    font-size: 0.875rem;
+  }
+  .legend {
+    gap: 10px 14px;
+  }
+  .legend span {
+    font-size: 0.6875rem;
+  }
+  .statusbar > span {
+    max-width: none;
+  }
+  .arrival strong {
+    font-size: 0.6875rem;
+  }
+  .risk-numbers > span {
+    font-size: 0.75rem;
+  }
+  .recommendation strong {
+    font-size: 0.8125rem;
+  }
+  .recommendation p {
+    font-size: 0.75rem;
+  }
+  .data-tag {
+    font-size: 0.5625rem;
+  }
+  .trip-chip {
+    font-size: 0.6875rem;
+  }
+  .map-workspace {
+    height: 730px;
+    min-height: 730px;
+  }
+}
