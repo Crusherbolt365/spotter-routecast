@@ -84,8 +84,8 @@ Run `npm.cmd run build` inside `frontend` for TypeScript and production-build ch
 
 ## Deployment and limits
 
-`render.yaml` defines a free Python service and a static frontend. Set the frontend's VITE_API_URL to the backend HTTPS URL and the backend's CORS_ALLOWED_ORIGINS to the frontend's exact origin. Set a random SECRET_KEY and DEBUG=false. Environment examples list the supported settings.
+`vercel.json` builds Django and Vite as two services on one domain: /api requests go to Django and other requests go to the frontend. Set SECRET_KEY and DEBUG=false in the hosting environment. Vercel's system hostnames are added to Django's allowed hosts. The frontend uses same-origin API requests, so a separate API URL is unnecessary.
 
-The backend uses one Gunicorn worker with four threads so its in-memory provider throttle is shared. Multiple processes or instances need shared caching and rate limiting. Free hosting can have cold starts; public APIs have variable capacity.
+On Vercel, caches and provider throttling are local to a function instance and can disappear on a cold start. They are not shared across autoscaled instances. A busier deployment needs shared caching and a service-wide rate limiter. Public APIs have variable capacity. Large JSON plan responses support gzip compression.
 
 OSRM uses a car profile: truck clearance, axle limits, closures and hours-of-service breaks are not modelled. Load changes weather risk, not road eligibility. Routes are limited to 3,000 miles. A checkpoint estimates the condition of its following segment; forecast uncertainty and continuous conditions between samples remain limitations.

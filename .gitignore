@@ -16,3 +16,9 @@ output/qa/short-plan*.json
 docs/
 output/
 frontend/vercel.json
+render.yaml
+
+.vercel
+.env*
+!.env.example
+!frontend/.env.example

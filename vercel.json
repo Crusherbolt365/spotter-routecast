@@ -1,0 +1,35 @@
+{
+  "services": {
+    "routecast-api": {
+      "root": "backend",
+      "framework": "django",
+      "entrypoint": "config.wsgi:application",
+      "functions": {
+        "config/wsgi.py": {"maxDuration": 120}
+      }
+    },
+    "routecast-web": {
+      "root": "frontend",
+      "framework": "vite",
+      "installCommand": "npm ci",
+      "buildCommand": "npm run build",
+      "outputDirectory": "dist"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api(/.*)?",
+      "destination": {
+        "type": "service",
+        "service": "routecast-api"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "type": "service",
+        "service": "routecast-web"
+      }
+    }
+  ]
+}
